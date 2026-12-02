@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-11-11T02:54:54.184331+00:00",
+  "generatedAt": "2026-12-02T07:43:19.214160+00:00",
   "season": "act3autochess",
-  "version": "V3_1",
+  "version": "V3_1_1",
   "sources": {
     "activity_table.json": {
       "url": "https://torappu.prts.wiki/gamedata/latest/excel/activity_table.json",
-      "sha256": "5a40a41e4523a3ce84cbee1b60477fff9813d954510e9c42dea192dc3b56864e"
+      "sha256": "16b7fbda9083b08d90bb7c65705f8c05fbab30b5caa48b38afa287ee6e5ea915"
     },
     "character_table.json": {
       "url": "https://torappu.prts.wiki/gamedata/latest/excel/character_table.json",
-      "sha256": "bf578356c458a03242eb82568b82f1e24391767990e57d25d480c465fd7d2267"
+      "sha256": "a27f7eb855aa19b30924dcc324ca28976a4020bd1ab7cb86fb0b616628488027"
     }
   },
   "counts": {
-    "operators": 141,
+    "operators": 142,
     "mainTraits": 10,
     "subTraits": 15
   },
-  "dataPath": "activity.AUTOCHESS.act3autochess.V3_1",
+  "dataPath": "activity.AUTOCHESS.act3autochess.V3_1_1",
   "excludedBonds": [
     {
       "id": "suntShip",
@@ -27,7 +27,7 @@
     }
   ],
   "excludedHiddenOrUnlistedChess": [
-    "chess_char_3_23_a",
+    "chess_char_3_22_a",
     "chess_char_5_22_a"
   ],
   "notes": [

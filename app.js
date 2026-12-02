@@ -10,7 +10,7 @@
 const SQUAD_SIZE_DEFAULT = 8;
 const SQUAD_SIZE_MAX     = 9;
 const BAN_TRAIT_LIMIT    = 5;
-const STORAGE_PREFIX    = 'tb_act3autochess_V3_1';
+const STORAGE_PREFIX    = 'tb_act3autochess_V3_1_1';
 
 // 当前小队上限，默认 8，解锁道具后为 9
 let squadMaxSize = SQUAD_SIZE_DEFAULT;

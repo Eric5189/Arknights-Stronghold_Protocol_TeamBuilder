@@ -219,7 +219,7 @@ def install(output: Path, season: str, version: str) -> Path:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--season", default="act3autochess")
-    parser.add_argument("--version", default="V3_1")
+    parser.add_argument("--version", default="V3_1_1")
     parser.add_argument("--source-dir", type=Path, help="Read downloaded tables offline")
     parser.add_argument("--output-dir", type=Path, default=ROOT / "data" / "generated")
     parser.add_argument("--list", action="store_true", help="List available seasons / versions only")

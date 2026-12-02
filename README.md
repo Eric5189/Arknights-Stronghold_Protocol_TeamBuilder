@@ -8,9 +8,9 @@
 
 ## 本次版本适配
 
-已适配「卫戍协议·规程·序列Ⅰ」，对应上游数据版本 **`act3autochess / V3_1`**。
+已适配「卫戍协议·规程·序列Ⅰ」，对应上游数据版本 **`act3autochess / V3_1_1`**。
 
-- 更新为 **141 名预设干员、10 个核心盟约（主羁绊）、15 个附加盟约（子／副羁绊）**，包含乌萨斯、伊比利亚、莱塔尼亚等本赛季盟约。
+- 更新为 **142 名预设干员、10 个核心盟约（主羁绊）、15 个附加盟约（子／副羁绊）**，包含乌萨斯、伊比利亚、莱塔尼亚等本赛季盟约。
 - 更新干员等阶、盟约归属、普通／精锐特质，以及盟约激活档位和效果。
 - 本局禁用上限调整为 **5 个主羁绊 + 5 个副羁绊**。
 - 更新禁用判定：有主羁绊的干员在所有主羁绊被禁用时移除；无主羁绊的干员在所有副羁绊被禁用时移除。
@@ -94,10 +94,10 @@ python -m http.server 8080
 python scripts/import_upstream.py --list
 
 # 生成本赛季数据，不替换正式文件
-python scripts/import_upstream.py --season act3autochess --version V3_1
+python scripts/import_upstream.py --season act3autochess --version V3_1_1
 
 # 核对结果后，归档旧数据并替换正式文件
-python scripts/import_upstream.py --season act3autochess --version V3_1 --install
+python scripts/import_upstream.py --season act3autochess --version V3_1_1 --install
 ```
 
 生成结果位于 `data/generated/`：

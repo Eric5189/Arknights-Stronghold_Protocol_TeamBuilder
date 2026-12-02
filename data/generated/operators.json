@@ -6,15 +6,17 @@
     "mainTrait": [
       "莱塔尼亚"
     ],
-    "subTraits": [],
+    "subTraits": [
+      "精准"
+    ],
     "effects": {
-      "normal": "<休整期结束时>使已激活的【莱塔尼亚】层数+4",
-      "elite": "<休整期结束时>使已激活的【莱塔尼亚】层数+8"
+      "normal": "<休整期结束时>使已激活的【莱塔尼亚】【精准】层数+3",
+      "elite": "<休整期结束时>使已激活的【莱塔尼亚】【精准】层数+6"
     },
     "abilities": {
       "normal": [
         {
-          "text": "<休整期结束时>使已激活的【莱塔尼亚】层数+4",
+          "text": "<休整期结束时>使已激活的【莱塔尼亚】【精准】层数+3",
           "eventType": "SERVER_PREP_FIN",
           "traitType": "持续叠加",
           "effectType": "SERVER_ADD_BOND",
@@ -28,7 +30,7 @@
       ],
       "elite": [
         {
-          "text": "<休整期结束时>使已激活的【莱塔尼亚】层数+8",
+          "text": "<休整期结束时>使已激活的【莱塔尼亚】【精准】层数+6",
           "eventType": "SERVER_PREP_FIN",
           "traitType": "持续叠加",
           "effectType": "SERVER_ADD_BOND",
@@ -104,17 +106,15 @@
     "mainTrait": [
       "莱塔尼亚"
     ],
-    "subTraits": [
-      "精准"
-    ],
+    "subTraits": [],
     "effects": {
-      "normal": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【莱塔尼亚】【精准】层数+1（每回合至多叠加8层）",
-      "elite": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【莱塔尼亚】【精准】层数+2（每回合至多叠加16层）"
+      "normal": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【莱塔尼亚】层数+1（每回合至多叠加14层）",
+      "elite": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【莱塔尼亚】层数+2（每回合至多叠加28层）"
     },
     "abilities": {
       "normal": [
         {
-          "text": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【莱塔尼亚】【精准】层数+1（每回合至多叠加8层）",
+          "text": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【莱塔尼亚】层数+1（每回合至多叠加14层）",
           "eventType": "IN_BATTLE",
           "traitType": "持续叠加",
           "effectType": "ADD_BOND",
@@ -128,7 +128,7 @@
       ],
       "elite": [
         {
-          "text": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【莱塔尼亚】【精准】层数+2（每回合至多叠加16层）",
+          "text": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【莱塔尼亚】层数+2（每回合至多叠加28层）",
           "eventType": "IN_BATTLE",
           "traitType": "持续叠加",
           "effectType": "ADD_BOND",
@@ -456,9 +456,7 @@
     "mainTrait": [
       "乌萨斯"
     ],
-    "subTraits": [
-      "奥术"
-    ],
+    "subTraits": [],
     "effects": {
       "normal": "<战斗中>【乌萨斯】每叠加2层，本干员攻击速度+1",
       "elite": "<战斗中>【乌萨斯】每叠加1层，本干员攻击速度+1"
@@ -605,7 +603,7 @@
       "伊比利亚"
     ],
     "subTraits": [
-      "不屈"
+      "灵巧"
     ],
     "effects": {
       "normal": "<休整期结束时>自身售出价格+1（自身售出价格至多为4）",
@@ -704,15 +702,17 @@
     "mainTrait": [
       "伊比利亚"
     ],
-    "subTraits": [],
+    "subTraits": [
+      "独行"
+    ],
     "effects": {
-      "normal": "<战斗中>周围12格每有一名敌人被击倒自身回复3点技力",
-      "elite": "<战斗中>周围12格每有一名敌人被击倒自身回复6点技力"
+      "normal": "<战斗中>【伊比利亚】每叠加2层，本干员攻击力+1%",
+      "elite": "<战斗中>【伊比利亚】每叠加1层，本干员攻击力+1%"
     },
     "abilities": {
       "normal": [
         {
-          "text": "<战斗中>周围12格每有一名敌人被击倒自身回复3点技力",
+          "text": "<战斗中>【伊比利亚】每叠加2层，本干员攻击力+1%",
           "eventType": "IN_BATTLE",
           "traitType": "作战能力",
           "effectType": "GAIN_BUFF",
@@ -722,21 +722,11 @@
           "sourceIds": [
             "garrison_167_a"
           ]
-        },
-        {
-          "text": null,
-          "eventType": "IN_BATTLE",
-          "traitType": "作战能力",
-          "effectType": "GAIN_BUFF",
-          "triggers": [],
-          "sourceIds": [
-            "garrison_169_a"
-          ]
         }
       ],
       "elite": [
         {
-          "text": "<战斗中>周围12格每有一名敌人被击倒自身回复6点技力",
+          "text": "<战斗中>【伊比利亚】每叠加1层，本干员攻击力+1%",
           "eventType": "IN_BATTLE",
           "traitType": "作战能力",
           "effectType": "GAIN_BUFF",
@@ -745,16 +735,6 @@
           ],
           "sourceIds": [
             "garrison_167_b"
-          ]
-        },
-        {
-          "text": null,
-          "eventType": "IN_BATTLE",
-          "traitType": "作战能力",
-          "effectType": "GAIN_BUFF",
-          "triggers": [],
-          "sourceIds": [
-            "garrison_169_b"
           ]
         }
       ]
@@ -872,13 +852,13 @@
       "奥术"
     ],
     "effects": {
-      "normal": "<休整期结束时>使已激活的【伊比利亚】叠加等同于场上所有干员售出价格的层数（每回合至多叠加12层）",
-      "elite": "<休整期结束时>使已激活的【伊比利亚】叠加等同于场上所有干员售出价格2倍的层数（每回合至多叠加24层）"
+      "normal": "<休整期结束时>使已激活的【伊比利亚】【奥术】叠加等同于场上所有干员售出价格的层数（每回合至多叠加16层）",
+      "elite": "<休整期结束时>使已激活的【伊比利亚】【奥术】叠加等同于场上所有干员售出价格2倍的层数（每回合至多叠加32层）"
     },
     "abilities": {
       "normal": [
         {
-          "text": "<休整期结束时>使已激活的【伊比利亚】叠加等同于场上所有干员售出价格的层数（每回合至多叠加12层）",
+          "text": "<休整期结束时>使已激活的【伊比利亚】【奥术】叠加等同于场上所有干员售出价格的层数（每回合至多叠加16层）",
           "eventType": "SERVER_PREP_FIN",
           "traitType": "持续叠加",
           "effectType": "SERVER_ADD_BOND_BOARD_SELL_PRICE",
@@ -892,7 +872,7 @@
       ],
       "elite": [
         {
-          "text": "<休整期结束时>使已激活的【伊比利亚】叠加等同于场上所有干员售出价格2倍的层数（每回合至多叠加24层）",
+          "text": "<休整期结束时>使已激活的【伊比利亚】【奥术】叠加等同于场上所有干员售出价格2倍的层数（每回合至多叠加32层）",
           "eventType": "SERVER_PREP_FIN",
           "traitType": "持续叠加",
           "effectType": "SERVER_ADD_BOND_BOARD_SELL_PRICE",
@@ -922,13 +902,13 @@
       "迅捷"
     ],
     "effects": {
-      "normal": "<休整期结束时>使已激活的【伊比利亚】【迅捷】层数+12",
-      "elite": "<休整期结束时>使已激活的【伊比利亚】【迅捷】层数+24"
+      "normal": "<休整期结束时>使已激活的【伊比利亚】【迅捷】层数+16",
+      "elite": "<休整期结束时>使已激活的【伊比利亚】【迅捷】层数+32"
     },
     "abilities": {
       "normal": [
         {
-          "text": "<休整期结束时>使已激活的【伊比利亚】【迅捷】层数+12",
+          "text": "<休整期结束时>使已激活的【伊比利亚】【迅捷】层数+16",
           "eventType": "SERVER_PREP_FIN",
           "traitType": "持续叠加",
           "effectType": "SERVER_ADD_BOND",
@@ -942,7 +922,7 @@
       ],
       "elite": [
         {
-          "text": "<休整期结束时>使已激活的【伊比利亚】【迅捷】层数+24",
+          "text": "<休整期结束时>使已激活的【伊比利亚】【迅捷】层数+32",
           "eventType": "SERVER_PREP_FIN",
           "traitType": "持续叠加",
           "effectType": "SERVER_ADD_BOND",
@@ -972,8 +952,8 @@
       "聚合"
     ],
     "effects": {
-      "normal": "<休整期结束时> 本回合每获得过一名干员，使已激活的【炎】【聚合】层数+2（每回合至多叠加16层）",
-      "elite": "<休整期结束时> 本回合每获得过一名干员，使已激活的【炎】【聚合】层数+4（每回合至多叠加32层）"
+      "normal": "<休整期结束时>本回合每获得过一名干员，使已激活的【炎】【聚合】层数+2（每回合至多叠加16层）",
+      "elite": "<休整期结束时>本回合每获得过一名干员，使已激活的【炎】【聚合】层数+4（每回合至多叠加32层）"
     },
     "abilities": {
       "normal": [
@@ -1018,9 +998,7 @@
     "mainTrait": [
       "炎"
     ],
-    "subTraits": [
-      "坚守"
-    ],
+    "subTraits": [],
     "effects": {
       "normal": "<战斗中>周围八格每有一名敌人触发元素损伤爆发使自身已激活的盟约层数+1（每回合至多叠加8层）",
       "elite": "<战斗中>周围八格每有一名敌人触发元素损伤爆发使自身已激活的盟约层数+2（每回合至多叠加16层）"
@@ -1197,13 +1175,13 @@
       "独行"
     ],
     "effects": {
-      "normal": "<战斗中>每次开启技能时使已激活的【萨尔贡】层数+1（每回合至多叠加2层）",
-      "elite": "<战斗中>每次开启技能时使已激活的【萨尔贡】层数+2（每回合至多叠加4层）"
+      "normal": "<战斗中>每次开启技能时使已激活的【萨尔贡】层数+3（每回合至多叠加3层）",
+      "elite": "<战斗中>每次开启技能时使已激活的【萨尔贡】层数+6（每回合至多叠加6层）"
     },
     "abilities": {
       "normal": [
         {
-          "text": "<战斗中>每次开启技能时使已激活的【萨尔贡】层数+1（每回合至多叠加2层）",
+          "text": "<战斗中>每次开启技能时使已激活的【萨尔贡】层数+3（每回合至多叠加3层）",
           "eventType": "IN_BATTLE",
           "traitType": "持续叠加",
           "effectType": "ADD_BOND",
@@ -1217,7 +1195,7 @@
       ],
       "elite": [
         {
-          "text": "<战斗中>每次开启技能时使已激活的【萨尔贡】层数+2（每回合至多叠加4层）",
+          "text": "<战斗中>每次开启技能时使已激活的【萨尔贡】层数+6（每回合至多叠加6层）",
           "eventType": "IN_BATTLE",
           "traitType": "持续叠加",
           "effectType": "ADD_BOND",
@@ -1247,13 +1225,13 @@
       "坚守"
     ],
     "effects": {
-      "normal": "<战斗中>每次开启技能时使已激活的【萨尔贡】【坚守】层数+2（每回合至多叠加4层）",
-      "elite": "<战斗中>每次开启技能时使已激活的【萨尔贡】【坚守】层数+4（每回合至多叠加8层）"
+      "normal": "<战斗中>每次开启技能时使已激活的【萨尔贡】【坚守】层数+5（每回合至多叠加5层）",
+      "elite": "<战斗中>每次开启技能时使已激活的【萨尔贡】【坚守】层数+10（每回合至多叠加10层）"
     },
     "abilities": {
       "normal": [
         {
-          "text": "<战斗中>每次开启技能时使已激活的【萨尔贡】【坚守】层数+2（每回合至多叠加4层）",
+          "text": "<战斗中>每次开启技能时使已激活的【萨尔贡】【坚守】层数+5（每回合至多叠加5层）",
           "eventType": "IN_BATTLE",
           "traitType": "持续叠加",
           "effectType": "ADD_BOND",
@@ -1267,7 +1245,7 @@
       ],
       "elite": [
         {
-          "text": "<战斗中>每次开启技能时使已激活的【萨尔贡】【坚守】层数+4（每回合至多叠加8层）",
+          "text": "<战斗中>每次开启技能时使已激活的【萨尔贡】【坚守】层数+10（每回合至多叠加10层）",
           "eventType": "IN_BATTLE",
           "traitType": "持续叠加",
           "effectType": "ADD_BOND",
@@ -1367,13 +1345,13 @@
       "不屈"
     ],
     "effects": {
-      "normal": "<战斗中>部署时使已激活的【萨尔贡】【不屈】盟约层数+4（每回合至多叠加12层）",
-      "elite": "<战斗中>部署时使已激活的【萨尔贡】【不屈】盟约层数+8（每回合至多叠加24层）"
+      "normal": "<战斗中>部署时使已激活的【萨尔贡】【不屈】盟约层数+6（每回合至多叠加12层）",
+      "elite": "<战斗中>部署时使已激活的【萨尔贡】【不屈】盟约层数+12（每回合至多叠加24层）"
     },
     "abilities": {
       "normal": [
         {
-          "text": "<战斗中>部署时使已激活的【萨尔贡】【不屈】盟约层数+4（每回合至多叠加12层）",
+          "text": "<战斗中>部署时使已激活的【萨尔贡】【不屈】盟约层数+6（每回合至多叠加12层）",
           "eventType": "IN_BATTLE",
           "traitType": "持续叠加",
           "effectType": "ADD_BOND",
@@ -1387,7 +1365,7 @@
       ],
       "elite": [
         {
-          "text": "<战斗中>部署时使已激活的【萨尔贡】【不屈】盟约层数+8（每回合至多叠加24层）",
+          "text": "<战斗中>部署时使已激活的【萨尔贡】【不屈】盟约层数+12（每回合至多叠加24层）",
           "eventType": "IN_BATTLE",
           "traitType": "持续叠加",
           "effectType": "ADD_BOND",
@@ -1478,35 +1456,35 @@
     ],
     "subTraits": [],
     "effects": {
-      "normal": "<获得时> 【谢拉格】层数+1（每次触发后升级，至多叠加12层）",
-      "elite": "<获得时> 【谢拉格】层数+1（每次触发后升级，至多叠加12层）"
+      "normal": "<战斗中>对每名敌人首次造成伤害时使目标陷入4秒寒冷",
+      "elite": "<战斗中>对每名敌人首次造成伤害时使目标陷入8秒寒冷"
     },
     "abilities": {
       "normal": [
         {
-          "text": "<获得时>【谢拉格】层数+{showtag_value_1}（每次触发后升级，至多叠加12层）",
-          "eventType": "SERVER_GAIN",
-          "traitType": "单次叠加",
-          "effectType": "SERVER_ADD_BOND_UPGRADE_LAYER",
+          "text": "<战斗中>对每名敌人首次造成伤害时使目标陷入4秒寒冷",
+          "eventType": "IN_BATTLE",
+          "traitType": "作战能力",
+          "effectType": "GAIN_BUFF",
           "triggers": [
-            "获得时"
+            "战斗中"
           ],
           "sourceIds": [
-            "garrison_50_a"
+            "garrison_88_a"
           ]
         }
       ],
       "elite": [
         {
-          "text": "<获得时>【谢拉格】层数+{showtag_value_1}（每次触发后升级，至多叠加12层）",
-          "eventType": "SERVER_GAIN",
-          "traitType": "单次叠加",
-          "effectType": "SERVER_ADD_BOND_UPGRADE_LAYER",
+          "text": "<战斗中>对每名敌人首次造成伤害时使目标陷入8秒寒冷",
+          "eventType": "IN_BATTLE",
+          "traitType": "作战能力",
+          "effectType": "GAIN_BUFF",
           "triggers": [
-            "获得时"
+            "战斗中"
           ],
           "sourceIds": [
-            "garrison_50_b"
+            "garrison_88_b"
           ]
         }
       ]
@@ -1625,7 +1603,8 @@
       "谢拉格"
     ],
     "subTraits": [
-      "协防干员"
+      "协防干员",
+      "迅捷"
     ],
     "effects": {
       "normal": "<战斗中>攻击范围内每有一名敌人进入冻结使已激活的【谢拉格】层数+1（每回合至多叠加16层）",
@@ -1674,9 +1653,7 @@
     "mainTrait": [
       "谢拉格"
     ],
-    "subTraits": [
-      "迅捷"
-    ],
+    "subTraits": [],
     "effects": {
       "normal": "<获得时>获得一次特殊刷新，下次刷新至少出现一名谢拉格干员",
       "elite": "<获得时>获得一次特殊刷新，下次刷新至少出现两名谢拉格干员"
@@ -1823,13 +1800,13 @@
       "投资人"
     ],
     "effects": {
-      "normal": "<战斗中>身前一格【谢拉格】【灵巧】干员每场战斗的叠层上限+75%",
-      "elite": "<战斗中>身前一格【谢拉格】【灵巧】干员每场战斗的叠层上限+150%"
+      "normal": "<战斗中>自身及身前一格【谢拉格】【灵巧】干员每场战斗的叠层上限+75%",
+      "elite": "<战斗中>自身及身前一格【谢拉格】【灵巧】干员每场战斗的叠层上限+150%"
     },
     "abilities": {
       "normal": [
         {
-          "text": "<战斗中>身前一格【谢拉格】【灵巧】干员每场战斗的叠层上限+75%",
+          "text": "<战斗中>自身及身前一格【谢拉格】【灵巧】干员每场战斗的叠层上限+75%",
           "eventType": "IN_BATTLE",
           "traitType": "持续叠加",
           "effectType": "ADD_BOND",
@@ -1844,7 +1821,7 @@
       ],
       "elite": [
         {
-          "text": "<战斗中>身前一格【谢拉格】【灵巧】干员每场战斗的叠层上限+150%",
+          "text": "<战斗中>自身及身前一格【谢拉格】【灵巧】干员每场战斗的叠层上限+150%",
           "eventType": "IN_BATTLE",
           "traitType": "持续叠加",
           "effectType": "ADD_BOND",
@@ -1871,7 +1848,9 @@
     "mainTrait": [
       "阿戈尔"
     ],
-    "subTraits": [],
+    "subTraits": [
+      "不屈"
+    ],
     "effects": {
       "normal": "<战斗中>部署时使已激活的【阿戈尔】层数+1（每回合至多叠加1层）",
       "elite": "<战斗中>部署时使已激活的【阿戈尔】层数+2（每回合至多叠加2层）"
@@ -2087,9 +2066,7 @@
     "mainTrait": [
       "阿戈尔"
     ],
-    "subTraits": [
-      "不屈"
-    ],
+    "subTraits": [],
     "effects": {
       "normal": "<战斗中>自身被击倒或与替身发生替换时使周围八格的【阿戈尔】干员回复5点技力",
       "elite": "<战斗中>自身被击倒或与替身发生替换时使周围八格的【阿戈尔】干员回复10点技力"
@@ -2749,13 +2726,13 @@
       "奇迹"
     ],
     "effects": {
-      "normal": "<刷新时>若为本回合首次主动刷新，使已激活的【莱塔尼亚】【叙拉古】层数+2（此干员在整备区也生效）",
-      "elite": "<刷新时>若为本回合首次主动刷新，使已激活的【叙拉古】【莱塔尼亚】层数+4（此干员在整备区也生效）"
+      "normal": "<刷新时>若为本回合首次主动刷新，使已激活的【莱塔尼亚】【叙拉古】层数+3（此干员在整备区也生效）",
+      "elite": "<刷新时>若为本回合首次主动刷新，使已激活的【叙拉古】【莱塔尼亚】层数+6（此干员在整备区也生效）"
     },
     "abilities": {
       "normal": [
         {
-          "text": "<刷新时>若为本回合首次主动刷新，使已激活的【莱塔尼亚】【叙拉古】层数+2（此干员在整备区也生效）",
+          "text": "<刷新时>若为本回合首次主动刷新，使已激活的【莱塔尼亚】【叙拉古】层数+3（此干员在整备区也生效）",
           "eventType": "SERVER_REFRESH_SHOP",
           "traitType": "持续叠加",
           "effectType": "SERVER_GAIN_BOND_LAYER_BY_REFRESH_CNT",
@@ -2769,7 +2746,7 @@
       ],
       "elite": [
         {
-          "text": "<刷新时>若为本回合首次主动刷新，使已激活的【叙拉古】【莱塔尼亚】层数+4（此干员在整备区也生效）",
+          "text": "<刷新时>若为本回合首次主动刷新，使已激活的【叙拉古】【莱塔尼亚】层数+6（此干员在整备区也生效）",
           "eventType": "SERVER_REFRESH_SHOP",
           "traitType": "持续叠加",
           "effectType": "SERVER_GAIN_BOND_LAYER_BY_REFRESH_CNT",
@@ -2797,58 +2774,8 @@
     ],
     "subTraits": [],
     "effects": {
-      "normal": "<获得时>获得一次免费刷新",
-      "elite": "<获得时>获得两次免费刷新"
-    },
-    "abilities": {
-      "normal": [
-        {
-          "text": "<获得时>获得一次免费刷新",
-          "eventType": "SERVER_GAIN",
-          "traitType": "整备能力",
-          "effectType": "SERVER_GAIN_FREE_REFRESH_COUNT",
-          "triggers": [
-            "获得时"
-          ],
-          "sourceIds": [
-            "garrison_73_a"
-          ]
-        }
-      ],
-      "elite": [
-        {
-          "text": "<获得时>获得两次免费刷新",
-          "eventType": "SERVER_GAIN",
-          "traitType": "整备能力",
-          "effectType": "SERVER_GAIN_FREE_REFRESH_COUNT",
-          "triggers": [
-            "获得时"
-          ],
-          "sourceIds": [
-            "garrison_73_b"
-          ]
-        }
-      ]
-    },
-    "source": {
-      "charId": "char_346_aosta",
-      "chessId": "chess_char_2_08_a",
-      "eliteChessId": "chess_char_2_08_b"
-    }
-  },
-  {
-    "id": "54",
-    "name": "忍冬",
-    "cost": 3,
-    "mainTrait": [
-      "叙拉古"
-    ],
-    "subTraits": [
-      "迅捷"
-    ],
-    "effects": {
-      "normal": "<获得时> 获得1次免费刷新（触发2次后升级，至多获得3次免费刷新）",
-      "elite": "<获得时> 获得1次免费刷新（触发2次后升级，至多获得3次免费刷新）"
+      "normal": "<获得时>获得1次免费刷新（触发2次后升级，至多获得3次免费刷新）",
+      "elite": "<获得时>获得1次免费刷新（触发2次后升级，至多获得3次免费刷新）"
     },
     "abilities": {
       "normal": [
@@ -2876,6 +2803,56 @@
           ],
           "sourceIds": [
             "garrison_74_b"
+          ]
+        }
+      ]
+    },
+    "source": {
+      "charId": "char_346_aosta",
+      "chessId": "chess_char_2_08_a",
+      "eliteChessId": "chess_char_2_08_b"
+    }
+  },
+  {
+    "id": "54",
+    "name": "忍冬",
+    "cost": 3,
+    "mainTrait": [
+      "叙拉古"
+    ],
+    "subTraits": [
+      "迅捷"
+    ],
+    "effects": {
+      "normal": "<获得时>自身所属盟约层数+6（无需激活盟约）",
+      "elite": "<获得时>自身所属盟约层数+12（无需激活盟约）"
+    },
+    "abilities": {
+      "normal": [
+        {
+          "text": "<获得时>自身所属盟约层数+6（无需激活盟约）",
+          "eventType": "SERVER_GAIN",
+          "traitType": "单次叠加",
+          "effectType": "SERVER_ADD_BOND_CHESS_ALL",
+          "triggers": [
+            "获得时"
+          ],
+          "sourceIds": [
+            "garrison_239_a"
+          ]
+        }
+      ],
+      "elite": [
+        {
+          "text": "<获得时>自身所属盟约层数+12（无需激活盟约）",
+          "eventType": "SERVER_GAIN",
+          "traitType": "单次叠加",
+          "effectType": "SERVER_ADD_BOND_CHESS_ALL",
+          "triggers": [
+            "获得时"
+          ],
+          "sourceIds": [
+            "garrison_239_b"
           ]
         }
       ]
@@ -2967,7 +2944,9 @@
     "mainTrait": [
       "叙拉古"
     ],
-    "subTraits": [],
+    "subTraits": [
+      "聚合"
+    ],
     "effects": {
       "normal": "<进入休整期时>触发身前一格的其他干员的“获得时”类效果",
       "elite": "<进入休整期时>触发身前两格的其他干员的“获得时”类效果"
@@ -3019,13 +2998,13 @@
       "突袭"
     ],
     "effects": {
-      "normal": "<战斗中>【叙拉古】【突袭】每叠加3层，本干员攻击力+1%",
-      "elite": "<战斗中>【叙拉古】【突袭】每叠加3层，本干员攻击力+2%"
+      "normal": "<战斗中>【叙拉古】【突袭】每叠加2层，本干员攻击力+1%",
+      "elite": "<战斗中>【叙拉古】【突袭】每叠加2层，本干员攻击力+2%"
     },
     "abilities": {
       "normal": [
         {
-          "text": "<战斗中>【叙拉古】【突袭】每叠加3层，本干员攻击力+1%",
+          "text": "<战斗中>【叙拉古】【突袭】每叠加2层，本干员攻击力+1%",
           "eventType": "IN_BATTLE",
           "traitType": "作战能力",
           "effectType": "GAIN_BUFF",
@@ -3039,7 +3018,7 @@
       ],
       "elite": [
         {
-          "text": "<战斗中>【叙拉古】【突袭】每叠加3层，本干员攻击力+2%",
+          "text": "<战斗中>【叙拉古】【突袭】每叠加2层，本干员攻击力+2%",
           "eventType": "IN_BATTLE",
           "traitType": "作战能力",
           "effectType": "GAIN_BUFF",
@@ -3065,7 +3044,9 @@
     "mainTrait": [
       "叙拉古"
     ],
-    "subTraits": [],
+    "subTraits": [
+      "奥术"
+    ],
     "effects": {
       "normal": "<战斗中>每击倒一名敌人使已激活的【叙拉古】层数+2（每场战斗至多叠加20层）\n（晋升为精锐状态时，使所有【叙拉古】干员获得此效果）",
       "elite": "<战斗中>所有【叙拉古】干员每击倒一名敌人使已激活的【叙拉古】层数+4（每场战斗至多叠加40层）"
@@ -3115,13 +3096,13 @@
     ],
     "subTraits": [],
     "effects": {
-      "normal": "<休整期结束时>使已激活的【维多利亚】层数+1",
-      "elite": "<休整期结束时>使已激活的【维多利亚】层数+2"
+      "normal": "<休整期结束时>使已激活的【维多利亚】层数+3",
+      "elite": "<休整期结束时>使已激活的【维多利亚】层数+6"
     },
     "abilities": {
       "normal": [
         {
-          "text": "<休整期结束时>使已激活的【维多利亚】层数+1",
+          "text": "<休整期结束时>使已激活的【维多利亚】层数+3",
           "eventType": "SERVER_PREP_FIN",
           "traitType": "持续叠加",
           "effectType": "SERVER_ADD_BOND",
@@ -3135,7 +3116,7 @@
       ],
       "elite": [
         {
-          "text": "<休整期结束时>使已激活的【维多利亚】层数+2",
+          "text": "<休整期结束时>使已激活的【维多利亚】层数+6",
           "eventType": "SERVER_PREP_FIN",
           "traitType": "持续叠加",
           "effectType": "SERVER_ADD_BOND",
@@ -3465,35 +3446,35 @@
       "坚守"
     ],
     "effects": {
-      "normal": "<战斗中>对每名敌人首次造成伤害时使目标陷入2秒寒冷",
-      "elite": "<战斗中>对每名敌人首次造成伤害时使目标陷入4秒寒冷"
+      "normal": "<获得时>【谢拉格】层数+1（每次触发后升级，至多叠加8层）",
+      "elite": "<获得时>【谢拉格】层数+1（每次触发后升级，至多叠加8层）"
     },
     "abilities": {
       "normal": [
         {
-          "text": "<战斗中>对每名敌人首次造成伤害时使目标陷入2秒寒冷",
-          "eventType": "IN_BATTLE",
-          "traitType": "作战能力",
-          "effectType": "GAIN_BUFF",
+          "text": "<获得时>【谢拉格】层数+{showtag_value_1}（每次触发后升级，至多叠加8层）",
+          "eventType": "SERVER_GAIN",
+          "traitType": "单次叠加",
+          "effectType": "SERVER_ADD_BOND_UPGRADE_LAYER",
           "triggers": [
-            "战斗中"
+            "获得时"
           ],
           "sourceIds": [
-            "garrison_88_a"
+            "garrison_50_a"
           ]
         }
       ],
       "elite": [
         {
-          "text": "<战斗中>对每名敌人首次造成伤害时使目标陷入4秒寒冷",
-          "eventType": "IN_BATTLE",
-          "traitType": "作战能力",
-          "effectType": "GAIN_BUFF",
+          "text": "<获得时>【谢拉格】层数+{showtag_value_1}（每次触发后升级，至多叠加8层）",
+          "eventType": "SERVER_GAIN",
+          "traitType": "单次叠加",
+          "effectType": "SERVER_ADD_BOND_UPGRADE_LAYER",
           "triggers": [
-            "战斗中"
+            "获得时"
           ],
           "sourceIds": [
-            "garrison_88_b"
+            "garrison_50_b"
           ]
         }
       ]
@@ -3514,35 +3495,61 @@
     ],
     "subTraits": [],
     "effects": {
-      "normal": "<战斗中>【维多利亚】【谢拉格】每叠加5层，本干员攻击力+1%",
-      "elite": "<战斗中>【维多利亚】【谢拉格】每叠加5层，本干员攻击力+2%"
+      "normal": "<获得时>自身所属盟约层数+4（无需激活盟约）；<战斗中>【维多利亚】【谢拉格】每叠加5层，本干员攻击力+1%",
+      "elite": "<获得时>自身所属盟约层数+8（无需激活盟约）；<战斗中>【维多利亚】【谢拉格】每叠加5层，本干员攻击力+2%"
     },
     "abilities": {
       "normal": [
         {
-          "text": "<战斗中>【维多利亚】【谢拉格】每叠加5层，本干员攻击力+1%",
+          "text": "<获得时>自身所属盟约层数+4（无需激活盟约）；<战斗中>【维多利亚】【谢拉格】每叠加5层，本干员攻击力+1%",
           "eventType": "IN_BATTLE",
           "traitType": "作战能力",
           "effectType": "GAIN_BUFF",
           "triggers": [
+            "获得时",
             "战斗中"
           ],
           "sourceIds": [
             "garrison_89_a"
           ]
+        },
+        {
+          "text": "<获得时>自身所属盟约层数+4（无需激活盟约）",
+          "eventType": "SERVER_GAIN",
+          "traitType": "单次叠加",
+          "effectType": "SERVER_ADD_BOND_CHESS_ALL",
+          "triggers": [
+            "获得时"
+          ],
+          "sourceIds": [
+            "garrison_248_a"
+          ]
         }
       ],
       "elite": [
         {
-          "text": "<战斗中>【维多利亚】【谢拉格】每叠加5层，本干员攻击力+2%",
+          "text": "<获得时>自身所属盟约层数+8（无需激活盟约）；<战斗中>【维多利亚】【谢拉格】每叠加5层，本干员攻击力+2%",
           "eventType": "IN_BATTLE",
           "traitType": "作战能力",
           "effectType": "GAIN_BUFF",
           "triggers": [
+            "获得时",
             "战斗中"
           ],
           "sourceIds": [
             "garrison_89_b"
+          ]
+        },
+        {
+          "text": "<获得时>自身所属盟约层数+8（无需激活盟约）",
+          "eventType": "SERVER_GAIN",
+          "traitType": "单次叠加",
+          "effectType": "SERVER_ADD_BOND_CHESS_ALL",
+          "triggers": [
+            "获得时"
+          ],
+          "sourceIds": [
+            "garrison_248_b"
           ]
         }
       ]
@@ -4002,35 +4009,35 @@
       "迅捷"
     ],
     "effects": {
-      "normal": "<战斗中>【迅捷】每叠加3层，本干员攻击力+1%",
-      "elite": "<战斗中>【迅捷】每叠加3层，本干员攻击力+2%"
+      "normal": "<休整期结束时>使已激活的【迅捷】层数+12",
+      "elite": "<休整期结束时>使已激活的【迅捷】层数+24"
     },
     "abilities": {
       "normal": [
         {
-          "text": "<战斗中>【迅捷】每叠加3层，本干员攻击力+1%",
-          "eventType": "IN_BATTLE",
-          "traitType": "作战能力",
-          "effectType": "GAIN_BUFF",
+          "text": "<休整期结束时>使已激活的【迅捷】层数+12",
+          "eventType": "SERVER_PREP_FIN",
+          "traitType": "持续叠加",
+          "effectType": "SERVER_ADD_BOND",
           "triggers": [
-            "战斗中"
+            "休整期结束时"
           ],
           "sourceIds": [
-            "garrison_231_a"
+            "garrison_245_a"
           ]
         }
       ],
       "elite": [
         {
-          "text": "<战斗中>【迅捷】每叠加3层，本干员攻击力+2%",
-          "eventType": "IN_BATTLE",
-          "traitType": "作战能力",
-          "effectType": "GAIN_BUFF",
+          "text": "<休整期结束时>使已激活的【迅捷】层数+24",
+          "eventType": "SERVER_PREP_FIN",
+          "traitType": "持续叠加",
+          "effectType": "SERVER_ADD_BOND",
           "triggers": [
-            "战斗中"
+            "休整期结束时"
           ],
           "sourceIds": [
-            "garrison_231_b"
+            "garrison_245_b"
           ]
         }
       ]
@@ -4051,13 +4058,13 @@
       "精准"
     ],
     "effects": {
-      "normal": "<战斗中>每次开启技能时使自身已激活的盟约层数+4（每场战斗至多叠加12层）",
-      "elite": "<战斗中>每次开启技能时使自身已激活的盟约层数+8（每场战斗至多叠加24层）"
+      "normal": "<战斗中>每次开启技能时使自身已激活的盟约层数+4（每场战斗至多叠加8层）",
+      "elite": "<战斗中>每次开启技能时使自身已激活的盟约层数+8（每场战斗至多叠加16层）"
     },
     "abilities": {
       "normal": [
         {
-          "text": "<战斗中>每次开启技能时使自身已激活的盟约层数+4（每场战斗至多叠加12层）",
+          "text": "<战斗中>每次开启技能时使自身已激活的盟约层数+4（每场战斗至多叠加8层）",
           "eventType": "IN_BATTLE",
           "traitType": "持续叠加",
           "effectType": "ADD_BOND",
@@ -4071,7 +4078,7 @@
       ],
       "elite": [
         {
-          "text": "<战斗中>每次开启技能时使自身已激活的盟约层数+8（每场战斗至多叠加24层）",
+          "text": "<战斗中>每次开启技能时使自身已激活的盟约层数+8（每场战斗至多叠加16层）",
           "eventType": "IN_BATTLE",
           "traitType": "持续叠加",
           "effectType": "ADD_BOND",
@@ -4149,35 +4156,35 @@
       "不屈"
     ],
     "effects": {
-      "normal": "<战斗中>【灵巧】【不屈】每叠加3层，本干员攻击力+1%",
-      "elite": "<战斗中>【灵巧】【不屈】每叠加3层，本干员攻击力+2%"
+      "normal": "<休整期结束时>使自身已激活的盟约层数+12",
+      "elite": "<休整期结束时>使自身已激活的盟约层数+24"
     },
     "abilities": {
       "normal": [
         {
-          "text": "<战斗中>【灵巧】【不屈】每叠加3层，本干员攻击力+1%",
-          "eventType": "IN_BATTLE",
-          "traitType": "作战能力",
-          "effectType": "GAIN_BUFF",
+          "text": "<休整期结束时>使自身已激活的盟约层数+12",
+          "eventType": "SERVER_PREP_FIN",
+          "traitType": "持续叠加",
+          "effectType": "SERVER_ADD_BOND_CHESS_ALL",
           "triggers": [
-            "战斗中"
+            "休整期结束时"
           ],
           "sourceIds": [
-            "garrison_105_a"
+            "garrison_243_a"
           ]
         }
       ],
       "elite": [
         {
-          "text": "<战斗中>【灵巧】【不屈】每叠加3层，本干员攻击力+2%",
-          "eventType": "IN_BATTLE",
-          "traitType": "作战能力",
-          "effectType": "GAIN_BUFF",
+          "text": "<休整期结束时>使自身已激活的盟约层数+24",
+          "eventType": "SERVER_PREP_FIN",
+          "traitType": "持续叠加",
+          "effectType": "SERVER_ADD_BOND_CHESS_ALL",
           "triggers": [
-            "战斗中"
+            "休整期结束时"
           ],
           "sourceIds": [
-            "garrison_105_b"
+            "garrison_243_b"
           ]
         }
       ]
@@ -4246,13 +4253,13 @@
     ],
     "subTraits": [],
     "effects": {
-      "normal": "<休整期结束时>使已激活的【伊比利亚】层数+2",
-      "elite": "<休整期结束时>使已激活的【伊比利亚】层数+4"
+      "normal": "<休整期结束时>使已激活的【伊比利亚】层数+3",
+      "elite": "<休整期结束时>使已激活的【伊比利亚】层数+6"
     },
     "abilities": {
       "normal": [
         {
-          "text": "<休整期结束时>使已激活的【伊比利亚】层数+2",
+          "text": "<休整期结束时>使已激活的【伊比利亚】层数+3",
           "eventType": "SERVER_PREP_FIN",
           "traitType": "持续叠加",
           "effectType": "SERVER_ADD_BOND",
@@ -4266,7 +4273,7 @@
       ],
       "elite": [
         {
-          "text": "<休整期结束时>使已激活的【伊比利亚】层数+4",
+          "text": "<休整期结束时>使已激活的【伊比利亚】层数+6",
           "eventType": "SERVER_PREP_FIN",
           "traitType": "持续叠加",
           "effectType": "SERVER_ADD_BOND",
@@ -4291,16 +4298,17 @@
     "cost": 1,
     "mainTrait": [],
     "subTraits": [
-      "奥术"
+      "奥术",
+      "灵巧"
     ],
     "effects": {
-      "normal": "<休整期结束时>使已激活的【奥术】层数+1",
-      "elite": "<休整期结束时>使已激活的【奥术】层数+2"
+      "normal": "<休整期结束时>使已激活的【奥术】【灵巧】层数+1",
+      "elite": "<休整期结束时>使已激活的【奥术】【灵巧】层数+2"
     },
     "abilities": {
       "normal": [
         {
-          "text": "<休整期结束时>使已激活的【奥术】层数+1",
+          "text": "<休整期结束时>使已激活的【奥术】【灵巧】层数+1",
           "eventType": "SERVER_PREP_FIN",
           "traitType": "持续叠加",
           "effectType": "SERVER_ADD_BOND",
@@ -4314,7 +4322,7 @@
       ],
       "elite": [
         {
-          "text": "<休整期结束时>使已激活的【奥术】层数+2",
+          "text": "<休整期结束时>使已激活的【奥术】【灵巧】层数+2",
           "eventType": "SERVER_PREP_FIN",
           "traitType": "持续叠加",
           "effectType": "SERVER_ADD_BOND",
@@ -4680,13 +4688,13 @@
       "不屈"
     ],
     "effects": {
-      "normal": "<战斗中>每击倒一名敌人使已激活的【突袭】【不屈】层数+4（每回合至多叠加16层）",
-      "elite": "<战斗中>每击倒一名敌人使已激活的【突袭】【不屈】层数+8（每回合至多叠加32层）"
+      "normal": "<战斗中>部署时使已激活的【突袭】【不屈】层数+4（每回合至多叠加16层）",
+      "elite": "<战斗中>部署时使已激活的【突袭】【不屈】层数+8（每回合至多叠加32层）"
     },
     "abilities": {
       "normal": [
         {
-          "text": "<战斗中>每击倒一名敌人使已激活的【突袭】【不屈】层数+4（每回合至多叠加16层）",
+          "text": "<战斗中>部署时使已激活的【突袭】【不屈】层数+4（每回合至多叠加16层）",
           "eventType": "IN_BATTLE",
           "traitType": "持续叠加",
           "effectType": "ADD_BOND",
@@ -4700,7 +4708,7 @@
       ],
       "elite": [
         {
-          "text": "<战斗中>每击倒一名敌人使已激活的【突袭】【不屈】层数+8（每回合至多叠加32层）",
+          "text": "<战斗中>部署时使已激活的【突袭】【不屈】层数+8（每回合至多叠加32层）",
           "eventType": "IN_BATTLE",
           "traitType": "持续叠加",
           "effectType": "ADD_BOND",
@@ -4729,16 +4737,16 @@
       "灵巧"
     ],
     "effects": {
-      "normal": "<获得时>获得一件精准狙击镜",
-      "elite": "<获得时>获得两件精准狙击镜"
+      "normal": "<获得时>获得一件灵巧涡轮手套、精准狙击镜或随身身份牌",
+      "elite": "<获得时>获得一件灵巧涡轮手套、精准狙击镜或随身身份牌，重复一次"
     },
     "abilities": {
       "normal": [
         {
-          "text": "<获得时>获得一件精准狙击镜",
+          "text": "<获得时>获得一件灵巧涡轮手套、精准狙击镜或随身身份牌",
           "eventType": "SERVER_GAIN",
           "traitType": "整备能力",
-          "effectType": "SERVER_GAIN_EQUIP",
+          "effectType": "SERVER_POOL_EQUIP",
           "triggers": [
             "获得时"
           ],
@@ -4749,10 +4757,10 @@
       ],
       "elite": [
         {
-          "text": "<获得时>获得两件精准狙击镜",
+          "text": "<获得时>获得一件灵巧涡轮手套、精准狙击镜或随身身份牌，重复一次",
           "eventType": "SERVER_GAIN",
           "traitType": "整备能力",
-          "effectType": "SERVER_GAIN_EQUIP",
+          "effectType": "SERVER_POOL_EQUIP",
           "triggers": [
             "获得时"
           ],
@@ -4822,11 +4830,12 @@
     "cost": 5,
     "mainTrait": [],
     "subTraits": [
-      "奥术"
+      "奥术",
+      "迅捷"
     ],
     "effects": {
-      "normal": "<休整期结束时> 本回合每消耗3资金，使已激活的【奥术】层数+2（每回合至多叠加18层）",
-      "elite": "<休整期结束时> 本回合每消耗3资金，使已激活的【奥术】层数+4（每回合至多叠加36层）"
+      "normal": "<休整期结束时>本回合每消耗3资金，使已激活的【奥术】层数+2（每回合至多叠加18层）",
+      "elite": "<休整期结束时>本回合每消耗3资金，使已激活的【奥术】层数+4（每回合至多叠加36层）"
     },
     "abilities": {
       "normal": [
@@ -4873,35 +4882,35 @@
       "不屈"
     ],
     "effects": {
-      "normal": "<获得时>【不屈】层数+4",
-      "elite": "<获得时>【不屈】层数+8"
+      "normal": "<休整期结束时>自身售出价格+1（自身售出价格至多为3）",
+      "elite": "<休整期结束时>自身售出价格+2（自身售出价格至多为6）"
     },
     "abilities": {
       "normal": [
         {
-          "text": "<获得时>【不屈】层数+4",
-          "eventType": "SERVER_GAIN",
-          "traitType": "单次叠加",
-          "effectType": "SERVER_ADD_BOND",
+          "text": "<休整期结束时>自身售出价格+1（自身售出价格至多为3）",
+          "eventType": "SERVER_PREP_FIN",
+          "traitType": "整备能力",
+          "effectType": "SERVER_SELF_SELL_PRICE_DELTA",
           "triggers": [
-            "获得时"
+            "休整期结束时"
           ],
           "sourceIds": [
-            "garrison_123_a"
+            "garrison_251_a"
           ]
         }
       ],
       "elite": [
         {
-          "text": "<获得时>【不屈】层数+8",
-          "eventType": "SERVER_GAIN",
-          "traitType": "单次叠加",
-          "effectType": "SERVER_ADD_BOND",
+          "text": "<休整期结束时>自身售出价格+2（自身售出价格至多为6）",
+          "eventType": "SERVER_PREP_FIN",
+          "traitType": "整备能力",
+          "effectType": "SERVER_SELF_SELL_PRICE_DELTA",
           "triggers": [
-            "获得时"
+            "休整期结束时"
           ],
           "sourceIds": [
-            "garrison_123_b"
+            "garrison_251_b"
           ]
         }
       ]
@@ -4971,35 +4980,61 @@
     ],
     "subTraits": [],
     "effects": {
-      "normal": "<战斗中>【卡西米尔】【谢拉格】【莱塔尼亚】每叠加6层，本干员技力自然回复速度+0.01/秒，生命上限+1%",
-      "elite": "<战斗中>【卡西米尔】【谢拉格】【莱塔尼亚】每叠加3层，本干员技力自然回复速度+0.01/秒，生命上限+1%"
+      "normal": "<获得时>自身所属盟约层数+8（无需激活盟约）\n<战斗中>部署时使自身已激活的盟约层数+8（每场战斗至多叠加24层）",
+      "elite": "<获得时>自身所属盟约层数+16（无需激活盟约）\n<战斗中>部署时使自身已激活的盟约层数+16（每场战斗至多叠加48层）"
     },
     "abilities": {
       "normal": [
         {
-          "text": "<战斗中>【卡西米尔】【谢拉格】【莱塔尼亚】每叠加6层，本干员技力自然回复速度+0.01/秒，生命上限+1%",
+          "text": "<获得时>自身所属盟约层数+8（无需激活盟约）\n<战斗中>部署时使自身已激活的盟约层数+8（每场战斗至多叠加24层）",
+          "eventType": "SERVER_GAIN",
+          "traitType": "单次叠加",
+          "effectType": "SERVER_ADD_BOND_CHESS_ALL",
+          "triggers": [
+            "获得时",
+            "战斗中"
+          ],
+          "sourceIds": [
+            "garrison_238_a"
+          ]
+        },
+        {
+          "text": "<战斗中>部署时使自身已激活的盟约层数+8（每场战斗至多叠加24层）",
           "eventType": "IN_BATTLE",
-          "traitType": "作战能力",
-          "effectType": "GAIN_BUFF",
+          "traitType": "持续叠加",
+          "effectType": "ADD_BOND",
           "triggers": [
             "战斗中"
           ],
           "sourceIds": [
-            "garrison_232_a"
+            "garrison_240_a"
           ]
         }
       ],
       "elite": [
         {
-          "text": "<战斗中>【卡西米尔】【谢拉格】【莱塔尼亚】每叠加3层，本干员技力自然回复速度+0.01/秒，生命上限+1%",
+          "text": "<获得时>自身所属盟约层数+16（无需激活盟约）\n<战斗中>部署时使自身已激活的盟约层数+16（每场战斗至多叠加48层）",
+          "eventType": "SERVER_GAIN",
+          "traitType": "单次叠加",
+          "effectType": "SERVER_ADD_BOND_CHESS_ALL",
+          "triggers": [
+            "获得时",
+            "战斗中"
+          ],
+          "sourceIds": [
+            "garrison_238_b"
+          ]
+        },
+        {
+          "text": "<战斗中>部署时使自身已激活的盟约层数+16（每场战斗至多叠加48层）",
           "eventType": "IN_BATTLE",
-          "traitType": "作战能力",
-          "effectType": "GAIN_BUFF",
+          "traitType": "持续叠加",
+          "effectType": "ADD_BOND",
           "triggers": [
             "战斗中"
           ],
           "sourceIds": [
-            "garrison_232_b"
+            "garrison_240_b"
           ]
         }
       ]
@@ -5021,18 +5056,18 @@
       "投资人"
     ],
     "effects": {
-      "normal": "<战斗中>【炎】【投资人】每叠加3层，本干员攻击力+1%",
-      "elite": "<战斗中>【炎】【投资人】每叠加3层，本干员攻击力+2%"
+      "normal": "<休整期结束时>使下个休整期额外获得1资金（此特质在整备区也生效）",
+      "elite": "<休整期结束时>使下个休整期额外获得2资金（此特质在整备区也生效）"
     },
     "abilities": {
       "normal": [
         {
-          "text": "<战斗中>【炎】【投资人】每叠加3层，本干员攻击力+1%",
-          "eventType": "IN_BATTLE",
-          "traitType": "作战能力",
-          "effectType": "GAIN_BUFF",
+          "text": "<休整期结束时>使下个休整期额外获得1资金（此特质在整备区也生效）",
+          "eventType": "SERVER_PREP_FIN",
+          "traitType": "整备能力",
+          "effectType": "SERVER_ONCE_GOLD",
           "triggers": [
-            "战斗中"
+            "休整期结束时"
           ],
           "sourceIds": [
             "garrison_40_a"
@@ -5041,12 +5076,12 @@
       ],
       "elite": [
         {
-          "text": "<战斗中>【炎】【投资人】每叠加3层，本干员攻击力+2%",
-          "eventType": "IN_BATTLE",
-          "traitType": "作战能力",
-          "effectType": "GAIN_BUFF",
+          "text": "<休整期结束时>使下个休整期额外获得2资金（此特质在整备区也生效）",
+          "eventType": "SERVER_PREP_FIN",
+          "traitType": "整备能力",
+          "effectType": "SERVER_ONCE_GOLD",
           "triggers": [
-            "战斗中"
+            "休整期结束时"
           ],
           "sourceIds": [
             "garrison_40_b"
@@ -5165,13 +5200,13 @@
       "突袭"
     ],
     "effects": {
-      "normal": "<战斗中>造成的伤害变为弱点伤害（根据敌人的防御力与法术抗性变换伤害类型）",
-      "elite": "<战斗中>造成的伤害变为弱点伤害（根据敌人的防御力与法术抗性变换伤害类型）"
+      "normal": "<战斗中>攻击力和生命上限+25%，造成的伤害变为弱点伤害（根据敌人的防御力与法术抗性变换伤害类型）",
+      "elite": "<战斗中>攻击力和生命上限+50%，造成的伤害变为弱点伤害（根据敌人的防御力与法术抗性变换伤害类型）"
     },
     "abilities": {
       "normal": [
         {
-          "text": "<战斗中>造成的伤害变为弱点伤害（根据敌人的防御力与法术抗性变换伤害类型）",
+          "text": "<战斗中>攻击力和生命上限+25%，造成的伤害变为弱点伤害（根据敌人的防御力与法术抗性变换伤害类型）",
           "eventType": "IN_BATTLE",
           "traitType": "作战能力",
           "effectType": "GAIN_BUFF",
@@ -5181,11 +5216,23 @@
           "sourceIds": [
             "garrison_131_a"
           ]
+        },
+        {
+          "text": "<战斗中>攻击力和生命上限+25%",
+          "eventType": "IN_BATTLE",
+          "traitType": "作战能力",
+          "effectType": "GAIN_BUFF",
+          "triggers": [
+            "战斗中"
+          ],
+          "sourceIds": [
+            "garrison_249_a"
+          ]
         }
       ],
       "elite": [
         {
-          "text": "<战斗中>造成的伤害变为弱点伤害（根据敌人的防御力与法术抗性变换伤害类型）",
+          "text": "<战斗中>攻击力和生命上限+50%，造成的伤害变为弱点伤害（根据敌人的防御力与法术抗性变换伤害类型）",
           "eventType": "IN_BATTLE",
           "traitType": "作战能力",
           "effectType": "GAIN_BUFF",
@@ -5194,6 +5241,18 @@
           ],
           "sourceIds": [
             "garrison_131_b"
+          ]
+        },
+        {
+          "text": "<战斗中>攻击力和生命上限+50%",
+          "eventType": "IN_BATTLE",
+          "traitType": "作战能力",
+          "effectType": "GAIN_BUFF",
+          "triggers": [
+            "战斗中"
+          ],
+          "sourceIds": [
+            "garrison_249_b"
           ]
         }
       ]
@@ -5351,54 +5410,6 @@
   },
   {
     "id": "104",
-    "name": "乌有",
-    "cost": 3,
-    "mainTrait": [
-      "炎"
-    ],
-    "subTraits": [],
-    "effects": {
-      "normal": "<获得时>获得一枚“盟约之币”",
-      "elite": "<获得时>获得两枚“盟约之币”"
-    },
-    "abilities": {
-      "normal": [
-        {
-          "text": "<获得时>获得一枚“盟约之币”",
-          "eventType": "SERVER_GAIN",
-          "traitType": "整备能力",
-          "effectType": "SERVER_GAIN_EQUIP",
-          "triggers": [
-            "获得时"
-          ],
-          "sourceIds": [
-            "garrison_136_a"
-          ]
-        }
-      ],
-      "elite": [
-        {
-          "text": "<获得时>获得两枚“盟约之币”",
-          "eventType": "SERVER_GAIN",
-          "traitType": "整备能力",
-          "effectType": "SERVER_GAIN_EQUIP",
-          "triggers": [
-            "获得时"
-          ],
-          "sourceIds": [
-            "garrison_136_b"
-          ]
-        }
-      ]
-    },
-    "source": {
-      "charId": "char_455_nothin",
-      "chessId": "chess_char_3_20_a",
-      "eliteChessId": "chess_char_3_20_b"
-    }
-  },
-  {
-    "id": "105",
     "name": "历阵锐枪芬",
     "cost": 3,
     "mainTrait": [
@@ -5507,12 +5518,12 @@
     },
     "source": {
       "charId": "char_1036_fang2",
-      "chessId": "chess_char_3_21_a",
-      "eliteChessId": "chess_char_3_21_b"
+      "chessId": "chess_char_3_20_a",
+      "eliteChessId": "chess_char_3_20_b"
     }
   },
   {
-    "id": "106",
+    "id": "105",
     "name": "渡桥",
     "cost": 2,
     "mainTrait": [],
@@ -5560,7 +5571,7 @@
     }
   },
   {
-    "id": "107",
+    "id": "106",
     "name": "Mon3tr",
     "cost": 5,
     "mainTrait": [],
@@ -5610,7 +5621,7 @@
     }
   },
   {
-    "id": "108",
+    "id": "107",
     "name": "凯瑟琳",
     "cost": 3,
     "mainTrait": [
@@ -5655,12 +5666,12 @@
     },
     "source": {
       "charId": "char_4162_cathy",
-      "chessId": "chess_char_3_22_a",
-      "eliteChessId": "chess_char_3_22_b"
+      "chessId": "chess_char_3_21_a",
+      "eliteChessId": "chess_char_3_21_b"
     }
   },
   {
-    "id": "109",
+    "id": "108",
     "name": "可露希尔",
     "cost": 5,
     "mainTrait": [],
@@ -5668,8 +5679,8 @@
       "投资人"
     ],
     "effects": {
-      "normal": "<休整期结束时> 本回合每获得过一名干员，使已激活的【投资人】层数+2（每回合至多叠加16层）",
-      "elite": "<休整期结束时> 本回合每获得过一名干员，使已激活的【投资人】层数+4（每回合至多叠加32层）"
+      "normal": "<休整期结束时>本回合每获得过一名干员，使已激活的【投资人】层数+2（每回合至多叠加16层）",
+      "elite": "<休整期结束时>本回合每获得过一名干员，使已激活的【投资人】层数+4（每回合至多叠加32层）"
     },
     "abilities": {
       "normal": [
@@ -5708,69 +5719,23 @@
     }
   },
   {
-    "id": "110",
-    "name": "矩",
-    "cost": 2,
-    "mainTrait": [
-      "炎"
-    ],
-    "subTraits": [],
-    "effects": {
-      "normal": "<获得时>获得等同于当前调度中心等级的【炎】层数",
-      "elite": "<获得时>获得等同于当前调度中心等级两倍的【炎】层数"
-    },
-    "abilities": {
-      "normal": [
-        {
-          "text": "<获得时>获得等同于当前调度中心等级的【炎】层数",
-          "eventType": "SERVER_GAIN",
-          "traitType": "单次叠加",
-          "effectType": "SERVER_ADD_BOND_METHOD",
-          "triggers": [
-            "获得时"
-          ],
-          "sourceIds": [
-            "garrison_35_a"
-          ]
-        }
-      ],
-      "elite": [
-        {
-          "text": "<获得时>获得等同于当前调度中心等级两倍的【炎】层数",
-          "eventType": "SERVER_GAIN",
-          "traitType": "单次叠加",
-          "effectType": "SERVER_ADD_BOND_METHOD",
-          "triggers": [
-            "获得时"
-          ],
-          "sourceIds": [
-            "garrison_35_b"
-          ]
-        }
-      ]
-    },
-    "source": {
-      "charId": "char_4221_ju",
-      "chessId": "chess_char_2_18_a",
-      "eliteChessId": "chess_char_2_18_b"
-    }
-  },
-  {
-    "id": "111",
+    "id": "109",
     "name": "拜松",
     "cost": 1,
     "mainTrait": [
       "炎"
     ],
-    "subTraits": [],
+    "subTraits": [
+      "坚守"
+    ],
     "effects": {
-      "normal": "<获得时>【炎】层数+2",
-      "elite": "<获得时>【炎】层数+4"
+      "normal": "<获得时>【炎】【坚守】层数+2",
+      "elite": "<获得时>【炎】【坚守】层数+4"
     },
     "abilities": {
       "normal": [
         {
-          "text": "<获得时>【炎】层数+2",
+          "text": "<获得时>【炎】【坚守】层数+2",
           "eventType": "SERVER_GAIN",
           "traitType": "单次叠加",
           "effectType": "SERVER_ADD_BOND",
@@ -5784,7 +5749,7 @@
       ],
       "elite": [
         {
-          "text": "<获得时>【炎】层数+4",
+          "text": "<获得时>【炎】【坚守】层数+4",
           "eventType": "SERVER_GAIN",
           "traitType": "单次叠加",
           "effectType": "SERVER_ADD_BOND",
@@ -5804,7 +5769,7 @@
     }
   },
   {
-    "id": "112",
+    "id": "110",
     "name": "褐果",
     "cost": 1,
     "mainTrait": [],
@@ -5812,35 +5777,35 @@
       "聚合"
     ],
     "effects": {
-      "normal": "<获得时>【聚合】层数+2",
-      "elite": "<获得时>【聚合】层数+4"
+      "normal": "<售出时>下回合额外获得1资金",
+      "elite": "<售出时>下回合额外获得2资金"
     },
     "abilities": {
       "normal": [
         {
-          "text": "<获得时>【聚合】层数+2",
-          "eventType": "SERVER_GAIN",
-          "traitType": "单次叠加",
-          "effectType": "SERVER_ADD_BOND",
+          "text": "<售出时>下回合额外获得1资金",
+          "eventType": "SERVER_CHESS_SOLD",
+          "traitType": "整备能力",
+          "effectType": "SERVER_ONCE_GOLD",
           "triggers": [
-            "获得时"
+            "售出时"
           ],
           "sourceIds": [
-            "garrison_115_a"
+            "garrison_244_a"
           ]
         }
       ],
       "elite": [
         {
-          "text": "<获得时>【聚合】层数+4",
-          "eventType": "SERVER_GAIN",
-          "traitType": "单次叠加",
-          "effectType": "SERVER_ADD_BOND",
+          "text": "<售出时>下回合额外获得2资金",
+          "eventType": "SERVER_CHESS_SOLD",
+          "traitType": "整备能力",
+          "effectType": "SERVER_ONCE_GOLD",
           "triggers": [
-            "获得时"
+            "售出时"
           ],
           "sourceIds": [
-            "garrison_115_b"
+            "garrison_244_b"
           ]
         }
       ]
@@ -5852,7 +5817,7 @@
     }
   },
   {
-    "id": "113",
+    "id": "111",
     "name": "风丸",
     "cost": 3,
     "mainTrait": [],
@@ -5895,12 +5860,12 @@
     },
     "source": {
       "charId": "char_4016_kazema",
-      "chessId": "chess_char_3_24_a",
-      "eliteChessId": "chess_char_3_24_b"
+      "chessId": "chess_char_3_23_a",
+      "eliteChessId": "chess_char_3_23_b"
     }
   },
   {
-    "id": "114",
+    "id": "112",
     "name": "鸿雪",
     "cost": 5,
     "mainTrait": [
@@ -5950,7 +5915,7 @@
     }
   },
   {
-    "id": "115",
+    "id": "113",
     "name": "仇白",
     "cost": 4,
     "mainTrait": [
@@ -6000,7 +5965,7 @@
     }
   },
   {
-    "id": "116",
+    "id": "114",
     "name": "星极",
     "cost": 2,
     "mainTrait": [],
@@ -6039,12 +6004,12 @@
     },
     "source": {
       "charId": "char_274_astesi",
-      "chessId": "chess_char_2_19_a",
-      "eliteChessId": "chess_char_2_19_b"
+      "chessId": "chess_char_2_18_a",
+      "eliteChessId": "chess_char_2_18_b"
     }
   },
   {
-    "id": "117",
+    "id": "115",
     "name": "焰尾",
     "cost": 5,
     "mainTrait": [
@@ -6054,13 +6019,13 @@
       "迅捷"
     ],
     "effects": {
-      "normal": "<休整期结束时>整备区每有一名干员，使已激活的【卡西米尔】【迅捷】层数+1",
-      "elite": "<休整期结束时>整备区每有一名干员，使已激活的【卡西米尔】【迅捷】层数+2"
+      "normal": "<休整期结束时>整备区每有一名干员，使已激活的【卡西米尔】层数+2，【迅捷】层数+1",
+      "elite": "<休整期结束时>整备区每有一名干员，使已激活的【卡西米尔】层数+4，【迅捷】层数+2"
     },
     "abilities": {
       "normal": [
         {
-          "text": "<休整期结束时>整备区每有一名干员，使已激活的【卡西米尔】【迅捷】层数+1",
+          "text": "<休整期结束时>整备区每有一名干员，使已激活的【卡西米尔】层数+2，【迅捷】层数+1",
           "eventType": "SERVER_PREP_FIN",
           "traitType": "持续叠加",
           "effectType": "SERVER_ADD_BOND_METHOD",
@@ -6070,11 +6035,23 @@
           "sourceIds": [
             "garrison_100_a"
           ]
+        },
+        {
+          "text": "<休整期结束时>整备区每有一名干员，使已激活的【迅捷】层数+1",
+          "eventType": "SERVER_PREP_FIN",
+          "traitType": "持续叠加",
+          "effectType": "SERVER_ADD_BOND_METHOD",
+          "triggers": [
+            "休整期结束时"
+          ],
+          "sourceIds": [
+            "garrison_242_a"
+          ]
         }
       ],
       "elite": [
         {
-          "text": "<休整期结束时>整备区每有一名干员，使已激活的【卡西米尔】【迅捷】层数+2",
+          "text": "<休整期结束时>整备区每有一名干员，使已激活的【卡西米尔】层数+4，【迅捷】层数+2",
           "eventType": "SERVER_PREP_FIN",
           "traitType": "持续叠加",
           "effectType": "SERVER_ADD_BOND_METHOD",
@@ -6083,6 +6060,18 @@
           ],
           "sourceIds": [
             "garrison_100_b"
+          ]
+        },
+        {
+          "text": "<休整期结束时>整备区每有一名干员，使已激活的【迅捷】层数+2",
+          "eventType": "SERVER_PREP_FIN",
+          "traitType": "持续叠加",
+          "effectType": "SERVER_ADD_BOND_METHOD",
+          "triggers": [
+            "休整期结束时"
+          ],
+          "sourceIds": [
+            "garrison_242_b"
           ]
         }
       ]
@@ -6094,7 +6083,7 @@
     }
   },
   {
-    "id": "118",
+    "id": "116",
     "name": "瑰盐",
     "cost": 2,
     "mainTrait": [
@@ -6139,12 +6128,12 @@
     },
     "source": {
       "charId": "char_4163_rosesa",
-      "chessId": "chess_char_2_20_a",
-      "eliteChessId": "chess_char_2_20_b"
+      "chessId": "chess_char_2_19_a",
+      "eliteChessId": "chess_char_2_19_b"
     }
   },
   {
-    "id": "119",
+    "id": "117",
     "name": "烈夏",
     "cost": 1,
     "mainTrait": [
@@ -6192,7 +6181,7 @@
     }
   },
   {
-    "id": "120",
+    "id": "118",
     "name": "至简",
     "cost": 3,
     "mainTrait": [
@@ -6231,26 +6220,27 @@
     },
     "source": {
       "charId": "char_4054_malist",
-      "chessId": "chess_char_3_25_a",
-      "eliteChessId": "chess_char_3_25_b"
+      "chessId": "chess_char_3_24_a",
+      "eliteChessId": "chess_char_3_24_b"
     }
   },
   {
-    "id": "121",
+    "id": "119",
     "name": "陨星",
     "cost": 1,
     "mainTrait": [],
     "subTraits": [
-      "迅捷"
+      "迅捷",
+      "灵巧"
     ],
     "effects": {
-      "normal": "<战斗中>每次开启技能时使已激活的【迅捷】层数+1（每回合至多叠加2层）",
-      "elite": "<战斗中>每次开启技能时使已激活的【迅捷】层数+2（每回合至多叠加4层）"
+      "normal": "<战斗中>每次开启技能时使已激活的【迅捷】【灵巧】层数+1（每回合至多叠加2层）",
+      "elite": "<战斗中>每次开启技能时使已激活的【迅捷】【灵巧】层数+2（每回合至多叠加4层）"
     },
     "abilities": {
       "normal": [
         {
-          "text": "<战斗中>每次开启技能时使已激活的【迅捷】层数+1（每回合至多叠加2层）",
+          "text": "<战斗中>每次开启技能时使已激活的【迅捷】【灵巧】层数+1（每回合至多叠加2层）",
           "eventType": "IN_BATTLE",
           "traitType": "持续叠加",
           "effectType": "ADD_BOND",
@@ -6264,7 +6254,7 @@
       ],
       "elite": [
         {
-          "text": "<战斗中>每次开启技能时使已激活的【迅捷】层数+2（每回合至多叠加4层）",
+          "text": "<战斗中>每次开启技能时使已激活的【迅捷】【灵巧】层数+2（每回合至多叠加4层）",
           "eventType": "IN_BATTLE",
           "traitType": "持续叠加",
           "effectType": "ADD_BOND",
@@ -6284,7 +6274,7 @@
     }
   },
   {
-    "id": "122",
+    "id": "120",
     "name": "机械师",
     "cost": 6,
     "mainTrait": [],
@@ -6333,7 +6323,7 @@
     }
   },
   {
-    "id": "123",
+    "id": "121",
     "name": "异客",
     "cost": 4,
     "mainTrait": [
@@ -6383,7 +6373,7 @@
     }
   },
   {
-    "id": "124",
+    "id": "122",
     "name": "塔露拉",
     "cost": 6,
     "mainTrait": [
@@ -6434,13 +6424,15 @@
     }
   },
   {
-    "id": "125",
+    "id": "123",
     "name": "真理",
     "cost": 2,
     "mainTrait": [
       "乌萨斯"
     ],
-    "subTraits": [],
+    "subTraits": [
+      "奥术"
+    ],
     "effects": {
       "normal": "购买价格为1",
       "elite": "购买价格为1"
@@ -6473,12 +6465,12 @@
     },
     "source": {
       "charId": "char_195_glassb",
-      "chessId": "chess_char_2_21_a",
-      "eliteChessId": "chess_char_2_21_b"
+      "chessId": "chess_char_2_20_a",
+      "eliteChessId": "chess_char_2_20_b"
     }
   },
   {
-    "id": "126",
+    "id": "124",
     "name": "奥尔佳",
     "cost": 3,
     "mainTrait": [
@@ -6523,12 +6515,12 @@
     },
     "source": {
       "charId": "char_4245_alga",
-      "chessId": "chess_char_3_26_a",
-      "eliteChessId": "chess_char_3_26_b"
+      "chessId": "chess_char_3_25_a",
+      "eliteChessId": "chess_char_3_25_b"
     }
   },
   {
-    "id": "127",
+    "id": "125",
     "name": "安洁莉娜",
     "cost": 4,
     "mainTrait": [
@@ -6602,7 +6594,7 @@
     }
   },
   {
-    "id": "128",
+    "id": "126",
     "name": "夕",
     "cost": 6,
     "mainTrait": [
@@ -6612,8 +6604,8 @@
       "奥术"
     ],
     "effects": {
-      "normal": "<休整期结束时> 本回合每获得过一名干员，使已激活的【炎】【奥术】层数+2（每回合至多叠加24层）",
-      "elite": "<休整期结束时> 本回合每获得过一名干员，使已激活的【炎】【奥术】层数+4（每回合至多叠加48层）"
+      "normal": "<休整期结束时>本回合每获得过一名干员，使已激活的【炎】【奥术】层数+2（每回合至多叠加24层）",
+      "elite": "<休整期结束时>本回合每获得过一名干员，使已激活的【炎】【奥术】层数+4（每回合至多叠加48层）"
     },
     "abilities": {
       "normal": [
@@ -6652,7 +6644,7 @@
     }
   },
   {
-    "id": "129",
+    "id": "127",
     "name": "冻河",
     "cost": 5,
     "mainTrait": [
@@ -6662,13 +6654,13 @@
       "迅捷"
     ],
     "effects": {
-      "normal": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【乌萨斯】【迅捷】层数+1（每场战斗至多叠加16层）",
-      "elite": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【乌萨斯】【迅捷】层数+2（每场战斗至多叠加32层）"
+      "normal": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【乌萨斯】层数+1（每场战斗至多叠加16层），【迅捷】层数+1（每场战斗至多叠加8层）",
+      "elite": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【乌萨斯】层数+2（每场战斗至多叠加32层），【迅捷】层数+2（每场战斗至多叠加16层）"
     },
     "abilities": {
       "normal": [
         {
-          "text": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【乌萨斯】【迅捷】层数+1（每场战斗至多叠加16层）",
+          "text": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【乌萨斯】层数+1（每场战斗至多叠加16层），【迅捷】层数+1（每场战斗至多叠加8层）",
           "eventType": "IN_BATTLE",
           "traitType": "持续叠加",
           "effectType": "ADD_BOND",
@@ -6678,11 +6670,23 @@
           "sourceIds": [
             "garrison_190_a"
           ]
+        },
+        {
+          "text": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【迅捷】层数+1（每场战斗至多叠加8层）",
+          "eventType": "IN_BATTLE",
+          "traitType": "持续叠加",
+          "effectType": "ADD_BOND",
+          "triggers": [
+            "战斗中"
+          ],
+          "sourceIds": [
+            "garrison_246_a"
+          ]
         }
       ],
       "elite": [
         {
-          "text": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【乌萨斯】【迅捷】层数+2（每场战斗至多叠加32层）",
+          "text": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【乌萨斯】层数+2（每场战斗至多叠加32层），【迅捷】层数+2（每场战斗至多叠加16层）",
           "eventType": "IN_BATTLE",
           "traitType": "持续叠加",
           "effectType": "ADD_BOND",
@@ -6691,6 +6695,18 @@
           ],
           "sourceIds": [
             "garrison_190_b"
+          ]
+        },
+        {
+          "text": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【迅捷】层数+2（每场战斗至多叠加16层）",
+          "eventType": "IN_BATTLE",
+          "traitType": "持续叠加",
+          "effectType": "ADD_BOND",
+          "triggers": [
+            "战斗中"
+          ],
+          "sourceIds": [
+            "garrison_246_b"
           ]
         }
       ]
@@ -6702,7 +6718,7 @@
     }
   },
   {
-    "id": "130",
+    "id": "128",
     "name": "青枳",
     "cost": 3,
     "mainTrait": [],
@@ -6746,12 +6762,12 @@
     },
     "source": {
       "charId": "char_488_buildr",
-      "chessId": "chess_char_3_27_a",
-      "eliteChessId": "chess_char_3_27_b"
+      "chessId": "chess_char_3_26_a",
+      "eliteChessId": "chess_char_3_26_b"
     }
   },
   {
-    "id": "131",
+    "id": "129",
     "name": "铸铁",
     "cost": 2,
     "mainTrait": [],
@@ -6759,47 +6775,43 @@
       "突袭"
     ],
     "effects": {
-      "normal": "<休整期结束时>使已激活的【突袭】层数+3",
-      "elite": "<休整期结束时>使已激活的【突袭】层数+6"
+      "normal": "售出价格为2",
+      "elite": "售出价格为4"
     },
     "abilities": {
       "normal": [
         {
-          "text": "<休整期结束时>使已激活的【突袭】层数+3",
-          "eventType": "SERVER_PREP_FIN",
-          "traitType": "持续叠加",
-          "effectType": "SERVER_ADD_BOND",
-          "triggers": [
-            "休整期结束时"
-          ],
+          "text": "售出价格为2",
+          "eventType": "SERVER_GAIN",
+          "traitType": "整备能力",
+          "effectType": "SERVER_SELF_SELL_PRICE_FIXED",
+          "triggers": [],
           "sourceIds": [
-            "garrison_209_a"
+            "garrison_250_a"
           ]
         }
       ],
       "elite": [
         {
-          "text": "<休整期结束时>使已激活的【突袭】层数+6",
-          "eventType": "SERVER_PREP_FIN",
-          "traitType": "持续叠加",
-          "effectType": "SERVER_ADD_BOND",
-          "triggers": [
-            "休整期结束时"
-          ],
+          "text": "售出价格为4",
+          "eventType": "SERVER_GAIN",
+          "traitType": "整备能力",
+          "effectType": "SERVER_SELF_SELL_PRICE_FIXED",
+          "triggers": [],
           "sourceIds": [
-            "garrison_209_b"
+            "garrison_250_b"
           ]
         }
       ]
     },
     "source": {
       "charId": "char_333_sidero",
-      "chessId": "chess_char_2_22_a",
-      "eliteChessId": "chess_char_2_22_b"
+      "chessId": "chess_char_2_21_a",
+      "eliteChessId": "chess_char_2_21_b"
     }
   },
   {
-    "id": "132",
+    "id": "130",
     "name": "华法琳",
     "cost": 4,
     "mainTrait": [],
@@ -6850,21 +6862,23 @@
     }
   },
   {
-    "id": "133",
+    "id": "131",
     "name": "拉普兰德",
     "cost": 1,
     "mainTrait": [
       "叙拉古"
     ],
-    "subTraits": [],
+    "subTraits": [
+      "独行"
+    ],
     "effects": {
-      "normal": "<获得时>【叙拉古】层数+2",
-      "elite": "<获得时>【叙拉古】层数+4"
+      "normal": "<获得时>【叙拉古】层数+3",
+      "elite": "<获得时>【叙拉古】层数+6"
     },
     "abilities": {
       "normal": [
         {
-          "text": "<获得时>【叙拉古】层数+2",
+          "text": "<获得时>【叙拉古】层数+3",
           "eventType": "SERVER_GAIN",
           "traitType": "单次叠加",
           "effectType": "SERVER_ADD_BOND",
@@ -6878,7 +6892,7 @@
       ],
       "elite": [
         {
-          "text": "<获得时>【叙拉古】层数+4",
+          "text": "<获得时>【叙拉古】层数+6",
           "eventType": "SERVER_GAIN",
           "traitType": "单次叠加",
           "effectType": "SERVER_ADD_BOND",
@@ -6898,21 +6912,22 @@
     }
   },
   {
-    "id": "134",
+    "id": "132",
     "name": "蕾缪安",
     "cost": 6,
     "mainTrait": [],
     "subTraits": [
-      "精准"
+      "精准",
+      "迅捷"
     ],
     "effects": {
-      "normal": "<战斗中>【精准】每叠加4层，本干员技力自然回复速度+0.01/秒",
-      "elite": "<战斗中>【精准】每叠加2层，本干员技力自然回复速度+0.01/秒"
+      "normal": "<战斗中>【精准】【迅捷】每叠加5层，本干员攻击力+1%",
+      "elite": "<战斗中>【精准】【迅捷】每叠加5层，本干员攻击力+2%"
     },
     "abilities": {
       "normal": [
         {
-          "text": "<战斗中>【精准】每叠加4层，本干员技力自然回复速度+0.01/秒",
+          "text": "<战斗中>【精准】【迅捷】每叠加5层，本干员攻击力+1%",
           "eventType": "IN_BATTLE",
           "traitType": "作战能力",
           "effectType": "GAIN_BUFF",
@@ -6926,7 +6941,7 @@
       ],
       "elite": [
         {
-          "text": "<战斗中>【精准】每叠加2层，本干员技力自然回复速度+0.01/秒",
+          "text": "<战斗中>【精准】【迅捷】每叠加5层，本干员攻击力+2%",
           "eventType": "IN_BATTLE",
           "traitType": "作战能力",
           "effectType": "GAIN_BUFF",
@@ -6946,12 +6961,13 @@
     }
   },
   {
-    "id": "135",
+    "id": "133",
     "name": "星源",
     "cost": 2,
     "mainTrait": [],
     "subTraits": [
-      "助力"
+      "助力",
+      "奇迹"
     ],
     "effects": {
       "normal": "<休整期结束时>使当前已激活且层数最多的盟约层数+2（此干员在整备区也生效）",
@@ -6989,12 +7005,12 @@
     },
     "source": {
       "charId": "char_135_halo",
-      "chessId": "chess_char_2_23_a",
-      "eliteChessId": "chess_char_2_23_b"
+      "chessId": "chess_char_2_22_a",
+      "eliteChessId": "chess_char_2_22_b"
     }
   },
   {
-    "id": "136",
+    "id": "134",
     "name": "寒檀",
     "cost": 4,
     "mainTrait": [],
@@ -7068,7 +7084,7 @@
     }
   },
   {
-    "id": "137",
+    "id": "135",
     "name": "地灵",
     "cost": 1,
     "mainTrait": [
@@ -7078,13 +7094,13 @@
       "独行"
     ],
     "effects": {
-      "normal": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【莱塔尼亚】层数+1（每回合至多叠加1层）",
-      "elite": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【莱塔尼亚】层数+2（每回合至多叠加2层）"
+      "normal": "<战斗中>攻击范围内每有一名敌人被击倒，使已激活的【莱塔尼亚】层数+2（每回合至多叠加4层）",
+      "elite": "<战斗中>攻击范围内每有一名敌人被击倒，使已激活的【莱塔尼亚】层数+4（每回合至多叠加8层）"
     },
     "abilities": {
       "normal": [
         {
-          "text": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【莱塔尼亚】层数+1（每回合至多叠加1层）",
+          "text": "<战斗中>攻击范围内每有一名敌人被击倒，使已激活的【莱塔尼亚】层数+2（每回合至多叠加4层）",
           "eventType": "IN_BATTLE",
           "traitType": "持续叠加",
           "effectType": "ADD_BOND",
@@ -7098,7 +7114,7 @@
       ],
       "elite": [
         {
-          "text": "<战斗中>攻击范围内每有一名敌人被击倒使已激活的【莱塔尼亚】层数+2（每回合至多叠加2层）",
+          "text": "<战斗中>攻击范围内每有一名敌人被击倒，使已激活的【莱塔尼亚】层数+4（每回合至多叠加8层）",
           "eventType": "IN_BATTLE",
           "traitType": "持续叠加",
           "effectType": "ADD_BOND",
@@ -7118,7 +7134,7 @@
     }
   },
   {
-    "id": "138",
+    "id": "136",
     "name": "缪尔赛思",
     "cost": 6,
     "mainTrait": [],
@@ -7166,7 +7182,7 @@
     }
   },
   {
-    "id": "139",
+    "id": "137",
     "name": "阿米娅",
     "cost": 5,
     "mainTrait": [],
@@ -7214,7 +7230,7 @@
     }
   },
   {
-    "id": "140",
+    "id": "138",
     "name": "安哲拉",
     "cost": 2,
     "mainTrait": [
@@ -7259,12 +7275,12 @@
     },
     "source": {
       "charId": "char_218_cuttle",
-      "chessId": "chess_char_2_24_a",
-      "eliteChessId": "chess_char_2_24_b"
+      "chessId": "chess_char_2_23_a",
+      "eliteChessId": "chess_char_2_23_b"
     }
   },
   {
-    "id": "141",
+    "id": "139",
     "name": "帕拉斯",
     "cost": 6,
     "mainTrait": [],
@@ -7310,6 +7326,152 @@
       "charId": "char_485_pallas",
       "chessId": "chess_char_6_20_a",
       "eliteChessId": "chess_char_6_20_b"
+    }
+  },
+  {
+    "id": "140",
+    "name": "截云",
+    "cost": 2,
+    "mainTrait": [
+      "炎"
+    ],
+    "subTraits": [
+      "精准"
+    ],
+    "effects": {
+      "normal": "<获得时>获得等同于当前调度中心等级的【炎】层数",
+      "elite": "<获得时>获得等同于当前调度中心等级两倍的【炎】层数"
+    },
+    "abilities": {
+      "normal": [
+        {
+          "text": "<获得时>获得等同于当前调度中心等级的【炎】层数",
+          "eventType": "SERVER_GAIN",
+          "traitType": "单次叠加",
+          "effectType": "SERVER_ADD_BOND_METHOD",
+          "triggers": [
+            "获得时"
+          ],
+          "sourceIds": [
+            "garrison_35_a"
+          ]
+        }
+      ],
+      "elite": [
+        {
+          "text": "<获得时>获得等同于当前调度中心等级两倍的【炎】层数",
+          "eventType": "SERVER_GAIN",
+          "traitType": "单次叠加",
+          "effectType": "SERVER_ADD_BOND_METHOD",
+          "triggers": [
+            "获得时"
+          ],
+          "sourceIds": [
+            "garrison_35_b"
+          ]
+        }
+      ]
+    },
+    "source": {
+      "charId": "char_4078_bdhkgt",
+      "chessId": "chess_char_2_24_a",
+      "eliteChessId": "chess_char_2_24_b"
+    }
+  },
+  {
+    "id": "141",
+    "name": "诗怀雅",
+    "cost": 3,
+    "mainTrait": [
+      "炎"
+    ],
+    "subTraits": [],
+    "effects": {
+      "normal": "<获得时>获得一枚“盟约之币”",
+      "elite": "<获得时>获得两枚“盟约之币”"
+    },
+    "abilities": {
+      "normal": [
+        {
+          "text": "<获得时>获得一枚“盟约之币”",
+          "eventType": "SERVER_GAIN",
+          "traitType": "整备能力",
+          "effectType": "SERVER_GAIN_EQUIP",
+          "triggers": [
+            "获得时"
+          ],
+          "sourceIds": [
+            "garrison_136_a"
+          ]
+        }
+      ],
+      "elite": [
+        {
+          "text": "<获得时>获得两枚“盟约之币”",
+          "eventType": "SERVER_GAIN",
+          "traitType": "整备能力",
+          "effectType": "SERVER_GAIN_EQUIP",
+          "triggers": [
+            "获得时"
+          ],
+          "sourceIds": [
+            "garrison_136_b"
+          ]
+        }
+      ]
+    },
+    "source": {
+      "charId": "char_308_swire",
+      "chessId": "chess_char_3_27_a",
+      "eliteChessId": "chess_char_3_27_b"
+    }
+  },
+  {
+    "id": "142",
+    "name": "镜匠",
+    "cost": 1,
+    "mainTrait": [],
+    "subTraits": [
+      "协防干员"
+    ],
+    "effects": {
+      "normal": "<休整期结束时>使已激活的附加盟约层数+1",
+      "elite": "<休整期结束时>使已激活的附加盟约层数+1（此干员在整备区也生效）"
+    },
+    "abilities": {
+      "normal": [
+        {
+          "text": "<休整期结束时>使已激活的附加盟约层数+1",
+          "eventType": "SERVER_PREP_FIN",
+          "traitType": "持续叠加",
+          "effectType": "SERVER_ADD_BOND",
+          "triggers": [
+            "休整期结束时"
+          ],
+          "sourceIds": [
+            "garrison_252_a"
+          ]
+        }
+      ],
+      "elite": [
+        {
+          "text": "<休整期结束时>使已激活的附加盟约层数+1（此干员在整备区也生效）",
+          "eventType": "SERVER_PREP_FIN",
+          "traitType": "持续叠加",
+          "effectType": "SERVER_ADD_BOND",
+          "triggers": [
+            "休整期结束时"
+          ],
+          "sourceIds": [
+            "garrison_252_b"
+          ]
+        }
+      ]
+    },
+    "source": {
+      "charId": "char_4169_caledo",
+      "chessId": "chess_char_1_20_a",
+      "eliteChessId": "chess_char_1_20_b"
     }
   }
 ]
